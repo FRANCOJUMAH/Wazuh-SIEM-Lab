@@ -105,7 +105,27 @@ Objective - Add a Kali Linux endpoint into Wazuh for security monitoring.
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/a4de2e7f793377b61c73d6c3cf89dee0738bc173/imgs/deploy-agent-linux2.png)
  _this images shows that KaliLinux VM running in Oracle VirtualBox can successfully communicate with Wazuh SIEM Server/Manager installed in UbuntuVm in Vmware workstation_
 
-- Configure the Agent Deployment
+  ## Configure the Agent Deployment
+  1. From the Wazuh Dashboard, navigate to Endpoints → Deploy New Agent
+  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/c0050df0ab5dcc4e1f8b06168620c6ca66018e3b/imgs/deploy-agent-linux1.png)
+  2. For the installation package, choose Linux (DEB amd64)
+  3. Enter Server Address: 192.168.17.130, Agent Name: Linux_Host, Group: Default
+  4. Here we are set now. Copy the generated commands and paste them into your KaliLinux terminal then hit enter to install the agent.
+  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/c0050df0ab5dcc4e1f8b06168620c6ca66018e3b/imgs/deploy-agent-linux3.png)
+
+  5. Kali Linux Wazuh Agent successfully downloaded and installed
+  6. Start the Agent in the terminal 
+         _- sudo systemctl daemon-reload
+         - sudo systemctl enable wazuh-agent
+         - sudo systemctl start wazuh-agent
+         - systemctl status wazuh-agent_
+ ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/c0050df0ab5dcc4e1f8b06168620c6ca66018e3b/imgs/deploy-agent-linux-done.png)
+
+  - KaliLinux Endpoint is now successfully deployed and is accessible from the Wazuh SIEM Manager as shown below 
+ ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/c0050df0ab5dcc4e1f8b06168620c6ca66018e3b/imgs/deploy-agent-linux-done1.png)
+  
+## Part 5 : Deploying a Windows Endpoint
+  
 
 
 
