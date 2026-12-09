@@ -63,6 +63,8 @@ Activities:
 Ubuntu Desktop Virtual Environment ready as shown in the figure below 
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-/blob/a817d5a1d3ccc1e688f3a5dc4f802b563801302e/imgs/Install-ubuntu.png)
 
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/bc219256922c11e1cfae6a1229918acbcedfbf34/imgs/Ubu-ready.png)
+
 
 
 
