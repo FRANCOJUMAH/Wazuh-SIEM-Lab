@@ -99,14 +99,13 @@ The installer automatically deployed: Wazuh Manager, Wazuh Indexer, Wazuh Dashbo
 # Part 4 : Deploying a Linux Endpoint
 Objective - Add a Kali Linux endpoint into Wazuh for security monitoring.
   ## Verify Connectivity 
-- Switch to root:  sudo i
-- Ping the Wazuh Manager: ping 192.168.17.130  - Successful replies verified network communication.
+- Switch to root:  _sudo i_
+- Ping the Wazuh Manager: _ping 192.168.17.130_  - the successful replies verifies network communication.
 
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/a4de2e7f793377b61c73d6c3cf89dee0738bc173/imgs/deploy-agent-linux2.png)
+ _this images shows that KaliLinux VM running in Oracle VirtualBox can successfully communicate with Wazuh SIEM Server/Manager installed in UbuntuVm in Vmware workstation_
 
-
-
-
+- Configure the Agent Deployment
 
 
 
