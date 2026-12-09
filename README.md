@@ -90,15 +90,19 @@ The installer automatically deployed: Wazuh Manager, Wazuh Indexer, Wazuh Dashbo
 - Accessing the dashboard - Wazuh Manager Dashboard can be accessing using (https://<wazuh-dashboard-ip>:443) in your preferred browser and login using the details showed in the terminal. And in this case the ip is 192.168.17.130
   
 - Initial Dashboard View
-Wazuh dashboard immediately after installation before adding any endpoints
+- The figure below shows Wazuh dashboard immediately after installation before adding any endpoints 
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/f3ccd28a07e008bcb76dade0fa0fdb5389b36be8/imgs/dash-vm.png)
 
+- The figure below shows a view of the initial Wazuh dashboard immediately after installation before adding any endpoints from the guest OS (Windows)
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/f3ccd28a07e008bcb76dade0fa0fdb5389b36be8/imgs/dash-guestOS.png)
 
 # Part 4 : Deploying a Linux Endpoint
-Objective - Enroll a Kali Linux endpoint into Wazuh for security monitoring.
+Objective - Add a Kali Linux endpoint into Wazuh for security monitoring.
+  ## Verify Connectivity 
+- Switch to root:  sudo i
+- Ping the Wazuh Manager: ping 192.168.17.130  - Successful replies verified network communication.
 
- 
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/a4de2e7f793377b61c73d6c3cf89dee0738bc173/imgs/deploy-agent-linux2.png)
 
 
 
