@@ -1,11 +1,10 @@
 # Wazuh SIEM Home Lab: Deployment and Endpoint Monitoring
 
-
+- **This project demonstrates the deployment of a Security Information and Event Management (SIEM) solution using Wazuh for centralized security monitoring, log management, threat detection, and endpoint visibility**
 ## 🎯 Project Overview
 
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-/blob/a817d5a1d3ccc1e688f3a5dc4f802b563801302e/imgs/wazuh-login.png)
 
-- **This project demonstrates the deployment of a Security Information and Event Management (SIEM) solution using Wazuh for centralized security monitoring, log management, threat detection, and endpoint visibility**
 - The lab environment was built using virtualization technologies and consists of:
      - Ubuntu Desktop hosting the Wazuh Manager
      - VMware Workstation as the primary hypervisor
@@ -85,29 +84,20 @@ The installer automatically deployed: Wazuh Manager, Wazuh Indexer, Wazuh Dashbo
 
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/0845da489b8ad09701fd603b0670081b8ee218b3/imgs/install-done1.png)
 
-## 📝 Background check
+- Verify that Services are installed and running - systemctl status wazuh-manager, systemctl status wazuh-indexer, systemctl status wazuh-dashboard
 
-1. Environment Setup
-- Host Machine: Vmware Worksatation running Ubuntu
-- Host Machine : Windows 11 running as a Guest OS
-- Host Machine: Oracle VirtualBox running Kali Linux VM
-
-- Networking: Two subnets, one virtual network - 192.168.17.0/24 and a logical network 192.168.1.0/24)
-
-Requirements:
-
-- ManageEngine OpManager installer (.bin file)
-  Here you can get the installation files for different platforms - https://www.manageengine.com/download.html
-
-- Root or sudo privileges
-
-- Working network connectivity between VM and monitored subnets
- 
-_Kali Linux - Linux is running as a virtual machine as shown below_
-  ![image](https://github.com/FRANCOJUMAH/Network-Monitoring/blob/810389816d1be622b00d06af49e4d3fa957af3e6/imgs/Kali-Linux.jpg)
+# Part 3: Accessing Wazuh Dashboard
+- Accessing the dashboard - Wazuh Manager Dashboard can be accessing using (https://<wazuh-dashboard-ip>:443) in your preferred browser and login using the details showed in the terminal. And in this case the ip is 192.168.17.130
   
-_Manage Engine Installer bin file in the default downloads folder_
-  ![image](https://github.com/FRANCOJUMAH/Network-Monitoring/blob/810389816d1be622b00d06af49e4d3fa957af3e6/imgs/bin%20install.jpg)
+- Initial Dashboard View
+Wazuh dashboard immediately after installation before adding any endpoints
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/f3ccd28a07e008bcb76dade0fa0fdb5389b36be8/imgs/dash-vm.png)
+
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/f3ccd28a07e008bcb76dade0fa0fdb5389b36be8/imgs/dash-guestOS.png)
+
+# Part 4 : Deploying a Linux Endpoint
+Objective - Enroll a Kali Linux endpoint into Wazuh for security monitoring.
+
  
 
 
