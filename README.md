@@ -67,11 +67,19 @@ Ubuntu Desktop Virtual Environment ready as shown in the figure below
 
 # Part 2: Installing Wazuh SIEM
 Objective - Deploy the Wazuh Manager, Indexer, and Dashboard
-1: Verify Network Configuration  
+ 1: Run the terminal with root privileges  - _sudo bash_ 
+ 2: Verify Network Configuration
  Check the assigned IP address  : _ip a_
-2: Install curl - The Wazuh installation requires curl  - _sudo apt install curl_
-3: Download the Wazuh Installation Script and Install Wazuh  - curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
+ ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/0845da489b8ad09701fd603b0670081b8ee218b3/imgs/ip%20addrr.png)
+ 3: Install curl - The Wazuh installation requires curl  - _sudo apt install curl_
+ 4: Download the Wazuh Installation Script and Install Wazuh  - curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
+The installer automatically deployed: Wazuh Manager, Wazuh Indexer, Wazuh Dashboard, Filebeat, TLS Certificates
 
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/0845da489b8ad09701fd603b0670081b8ee218b3/imgs/no%20curl.png)
+
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/0845da489b8ad09701fd603b0670081b8ee218b3/imgs/install-done.png)
+
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/0845da489b8ad09701fd603b0670081b8ee218b3/imgs/install-done1.png)
 
 ## 📝 Background check
 
