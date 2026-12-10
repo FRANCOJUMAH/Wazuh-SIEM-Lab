@@ -68,7 +68,7 @@ Ubuntu Desktop Virtual Environment ready as shown in the figure below
 Objective - Deploy the Wazuh Manager, Indexer, and Dashboard
  - Run the terminal with root privileges  - _sudo bash_ 
  
- - Verify Network Configuration
+ - Verify Network Configuration - 
  Check the assigned IP address  : _ip a_
  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/0845da489b8ad09701fd603b0670081b8ee218b3/imgs/ip%20addrr.png)
  - Install curl - The Wazuh installation requires curl  - _sudo apt install curl_
@@ -211,6 +211,7 @@ _The snapshot below shows Security event data collected and displayed through th
 - Vmware Workstation - https://www.vmware.com/info/workstation-pro/evaluation
 - Virtual Box - https://www.virtualbox.org/wiki/Downloads
 - Ubuntu - https://ubuntu.com/download/desktop
+- Video of this lab showing Wazuh SIEM - https://lnkd.in/p/dYrAQZNg
 
 
   _N/B - This is not the end. There are so many functionalities to unwind in this lab. 
