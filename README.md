@@ -197,7 +197,7 @@ _The snapshot below shows Security event data collected and displayed through th
   - All enrolled agents remained online.
   - Endpoints reported health and inventory information successfully.
   - Log collection was functioning correctly.
-
+    
 **Next task on this lab is :**
  - Enable Security Configuration Assessment (SCA) scans.
  - Configure File Integrity Monitoring (FIM) on critical paths.
