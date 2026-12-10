@@ -178,7 +178,7 @@ From the Linux endpoint dashboard, a system admin or Soc Analyst can utilize the
 _The snapshot below shows Security event data collected and displayed through the Threat Hunting module._
  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/061c4e920655bf0deafde6c158400e398909e6eb/imgs/threat-hunting-logs.png)
 
- ## IT Hygiene Assessment
+ ## 🎯IT Hygiene Assessment
  Summary - The Wazuh deployment successfully established centralized visibility across Linux and Windows systems.
  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/061c4e920655bf0deafde6c158400e398909e6eb/imgs/hygiene%20report.png)
  
@@ -192,8 +192,32 @@ _The snapshot below shows Security event data collected and displayed through th
   - Endpoint Inventory	✅ Functional
   - Log Collection	✅ Active
 
-**Findings**
+**🎯Findings**
   - Endpoint Monitoring
   - All enrolled agents remained online.
   - Endpoints reported health and inventory information successfully.
   - Log collection was functioning correctly.
+
+**Next task on this lab is :**
+ - Enable Security Configuration Assessment (SCA) scans.
+ - Configure File Integrity Monitoring (FIM) on critical paths.
+ - Integrate firewall Syslog events.
+ - Configure Active Response actions.
+ - Enable email notifications for high-severity alerts.
+ - Create custom detection rules based on organizational requirements.
+
+**🎯Resources**
+- Wazuh - https://documentation.wazuh.com/current/getting-started/index.html
+- Vmware Workstation - https://www.vmware.com/info/workstation-pro/evaluation
+- Virtual Box - https://www.virtualbox.org/wiki/Downloads
+- Ubuntu - https://ubuntu.com/download/desktop
+
+
+  _N/B - This is not the end. There are so many functionalities to unwind in this lab. 
+  I hope this doc was instrumental and of help as you go on to set up your lab environment that would go along to help in learning and monitoring your network environments_
+  
+   _Credits >> Franco Juma, Follow and connect with me on LinkedIn : https://www.linkedin.com/in/franco-jumah/_
+    
+                                                          Keep Building and Keep Learning
+  
+              
