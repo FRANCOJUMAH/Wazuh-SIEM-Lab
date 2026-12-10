@@ -74,7 +74,8 @@ Objective - Deploy the Wazuh Manager, Indexer, and Dashboard
  - Install curl - The Wazuh installation requires curl  - _sudo apt install curl_
  
  - Download the Wazuh Installation Script and Install Wazuh  - curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
-   _A detailed guide on how to run and install Wazuh is on their official website - https://wazuh.com/install/
+ - 
+  Note : _A detailed guide on how to run and install Wazuh is on their official website - https://wazuh.com/install/_
    
 The installer automatically deployed: Wazuh Manager, Wazuh Indexer, Wazuh Dashboard, Filebeat, TLS Certificates
 
@@ -125,8 +126,31 @@ Objective - Add a Kali Linux endpoint into Wazuh for security monitoring.
  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/c0050df0ab5dcc4e1f8b06168620c6ca66018e3b/imgs/deploy-agent-linux-done1.png)
   
 ## Part 5 : Deploying a Windows Endpoint
+  Objective - Enroll a Windows 11 endpoint into Wazuh.
   
+1. Verify Connectivity - Open PowerShell as Administrator:
+    - _ping 192.168.17.130_
+    
+2. Deploy Agent - 
+   -  Navigate to: Endpoints → Deploy New Agent
+   -   For the installation package, choose Windows
+   -  Enter Server Address: 192.168.17.130, Agent Name: Linux_Host, Group: Default
+  ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/25823fc335b617959b496ab1bab648468d23b29d/imgs/deploy-agent-win.png)
+   - Install the generated Wazuh Agent package by running the generated commands in powershell  
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/09fc6a0e87ee890041176b58086e22ca6962b37b/imgs/deploy-agent-win1.png)
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/09fc6a0e87ee890041176b58086e22ca6962b37b/imgs/deploy-agent-win2.png)
 
+   - Verify Service - _Get-Service wazuh_
+   - Start the Service (Wazuh) - _NET START Wazuh_
+   
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/09fc6a0e87ee890041176b58086e22ca6962b37b/imgs/win-agent-start.png)
 
+   - Windows Endpoint is now successfully deployed and is accessible from the Wazuh SIEM Manager as shown below 
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/09fc6a0e87ee890041176b58086e22ca6962b37b/imgs/win-agent-start1.png)
 
+## Part 6: Endpoint Registration Verification
+
+After enrolling both endpoints, the Wazuh dashboard displayed both agents successfully. 
+_Both Windows and Kali Linux endpoints reporting successfully as shown below_
+![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/09fc6a0e87ee890041176b58086e22ca6962b37b/imgs/Ubu-agents-2.png)
 
