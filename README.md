@@ -154,3 +154,46 @@ After enrolling both endpoints, the Wazuh dashboard displayed both agents succes
 _Both Windows and Kali Linux endpoints reporting successfully as shown below_
 ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/09fc6a0e87ee890041176b58086e22ca6962b37b/imgs/Ubu-agents-2.png)
 
+Results : ✅ Both agents registered   ✅ Both endpoints online  ✅ Event collection operational  ✅ Centralized monitoring established
+
+## Part 7: Endpoint Asset Inventory
+ - Wazuh automatically gathers host information from enrolled systems.
+ - In the Wazuh Dashboard, navigate to: Endpoints → Linux_Host
+ 
+ _The snapshot below shows asset inventory and endpoint monitoring details collected from Kali Linux._
+ ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/061c4e920655bf0deafde6c158400e398909e6eb/imgs/Linux-Host.png)
+
+From the Linux endpoint dashboard, a system admin or Soc Analyst can utilize the security monitoring features available like : 
+   - Vulnerability Detection
+   - Compliance Monitoring
+   - Configuration Assessment
+   - File Integrity Monitoring
+   - MITRE ATT&CK Mapping
+   - Security Event Monitoring
+
+## Part 8: Threat Hunting and Log Analysis
+ - Objective - Validate collection of security events from monitored assets.
+ - Navigate to: Threat Hunting → Events
+   
+_The snapshot below shows Security event data collected and displayed through the Threat Hunting module._
+ ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/061c4e920655bf0deafde6c158400e398909e6eb/imgs/threat-hunting-logs.png)
+
+ ## IT Hygiene Assessment
+ Summary - The Wazuh deployment successfully established centralized visibility across Linux and Windows systems.
+ ![image](https://github.com/FRANCOJUMAH/Wazuh-SIEM-Lab/blob/061c4e920655bf0deafde6c158400e398909e6eb/imgs/hygiene%20report.png)
+ 
+    Infrastructure Status
+**Component Status**
+  - Ubuntu Wazuh Manager  ✅ Operational
+  - Wazuh Dashboard	✅ Operational
+  - Kali Linux Agent	✅ Connected
+  - Windows Agent	✅ Connected
+  - Threat Hunting	✅ Functional
+  - Endpoint Inventory	✅ Functional
+  - Log Collection	✅ Active
+
+**Findings**
+  - Endpoint Monitoring
+  - All enrolled agents remained online.
+  - Endpoints reported health and inventory information successfully.
+  - Log collection was functioning correctly.
